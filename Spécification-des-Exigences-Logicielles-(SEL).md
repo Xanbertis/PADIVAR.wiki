@@ -25,3 +25,17 @@ Le document SEL est organisé avec les sections principales suivantes :
 - 2. Description générale
 - 3. Exigences fonctionnelles
 - 4. Exigences non-fonctionnelles
+
+# 2. Description générale
+## 2.1 Environnement
+L'application PADIVAR est une application autonome compatible avec plusieurs OS : Windows, MacOS et Linux. Elle sera programmée en XXXX et utilisera une base de données XXXX pour stocker et récupérer les informations récupérées du port OBD. PADIVAR doit donner une interface pour les utilisateurs afin de voir les informations d'une voiture récupérées par OBD, et proposer des visualisations et explications de ces données.
+
+## 2.2 Fonctions
+
+## 2.3 Caractéristiques des utilisateurs
+
+## 2.4 Contraintes
+
+## 2.5 Hypothèses et dépendances
+
+# 3. Exigences spécifiques
