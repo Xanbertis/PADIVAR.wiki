@@ -19,7 +19,7 @@ OBD (On-Board Diagnostics, littéralement Diagnostic A Bord) : Un système d'aut
 
 ## 1.4 Réferences
 
-## 1.5 Vue d'ensemble
+## 1.5 Structure du document
 Le document SEL est organisé avec les sections principales suivantes :
 - 1. Introduction
 - 2. Description générale
@@ -32,7 +32,7 @@ L'introduction donne un aperçu du Logiciel et du but du document. La Descriptio
 ## 2.1 Environnement
 L'application PADIVAR est une application compatible avec plusieurs OS : Windows, MacOS et Linux. Elle sera programmée en Java et utilisera une base de données XXXX pour stocker et récupérer les informations récupérées du port OBD. PADVIAR sera utilisé en conjonction avec un outil OBD (comme mentionné par la fonctionnalité F001 ci-dessous), ou un export issu de l'application. PADIVAR doit donner une interface pour les utilisateurs afin de voir les informations d'une voiture récupérées par OBD, et proposer des visualisations et explications de ces données.
 
-## 2.2 Fonctions
+## 2.2 Fonctionnalités du produit
 | ID Fonctionnalité | Fonctionnalité | Description |
 | --- | --- | --- |
 | F001 | Connexion à la voiture | Le système permettra à l'utilisateur de se connecter à une voiture par son port OBD avec le matériel approprié  |
@@ -59,7 +59,7 @@ PADVIAR sera utilisé par des garagistes indépendants ou solidaires ne pouvant 
 
 ## 2.6 Le reste
 
-# 3. Exigences spécifiques
+# 3. Exigences Fonctionelles
 | ID | FR001 |
 | --- | --- |
 | Demande | Le système permettra à l'utilisateur de connecter le logiciel à son outil OBD, lui-même branché à une voiture avec le contact mis, par Bluetooth OU Wi-Fi OU port série |
@@ -67,3 +67,9 @@ PADVIAR sera utilisé par des garagistes indépendants ou solidaires ne pouvant 
 | Méthode de vérification | Une connexion à une appareil OBD correctement connecté sur une voiture avec le contact mis doit réussir. |
 | Priorité [1-5] | 1 |
 | Source/Origine | F001 |
+
+## 3.1 Dynamique de réalisation des requêtes
+
+# 4. Exigences Non Fonctionnelles
+
+# 5. Captures d'écran
