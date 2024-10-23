@@ -63,7 +63,7 @@ PADVIAR sera utilisé par des garagistes indépendants ou solidaires ne pouvant 
 | ID | FR001 |
 | --- | --- |
 | Demande | Le système permettra à l'utilisateur de connecter le logiciel à son outil OBD, lui-même branché à une voiture avec le contact mis, par Bluetooth OU Wi-Fi OU port série |
-| Explication | Une fois le logiciel lancé, l'utilisateur pourra initier une nouvelle connection grâce a un bouton. Celui-ci demandera le mode de connection (Bluetooth, Wi-Fi ou port série) et permettra de chercher  |
-| Méthode de vérification | A |
+| Explication | Une fois le logiciel lancé, l'utilisateur pourra initier une nouvelle connection grâce a un bouton. Celui-ci ouvrira une fenêtre demandant le mode de connection (Bluetooth, Wi-Fi ou port série) et permettant de chercher des appareils OBD correspondant au mode de connection. Une fois l'appareil sélectionné, l'application se connectera sans intervention de l'utilisateur. En cas d'échec de connexion, l'application ré-affiche la fenêtre de connexion avec les derniers paramètres renseignés de l'utilisateur, permettant leur connexion. |
+| Méthode de vérification | Une connexion à une appareil OBD correctement connecté sur une voiture avec le contact mis doit réussir. |
 | Priorité [1-5] | 1 |
 | Source/Origine | F001 |
